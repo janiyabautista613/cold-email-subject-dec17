@@ -1,8 +1,8 @@
 # Cold-Email Subject Line Formula
 
-[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/c/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
-![rank](https://make.fun/badge/janiyabautista613/cold-email-subject-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/cold-email-subject-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/janiyabautista613/cold-email-subject-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/janiyabautista613/cold-email-subject-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
 
 Entry for the make.fun bounty "The Cold-Email Subject Line Formula"
 (`u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68`).
